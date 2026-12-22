@@ -10,4 +10,3 @@ stu3 = student("Manoj", 9.8)
         
 print(f"{stu1.name} has CGPA = {stu1.get_cgpa()}")
 print(f"{stu2.name} has CGPA = {stu2.get_cgpa()}")
-print(f"{stu3.name} has CGPA = {stu3.get_cgpa()}")
