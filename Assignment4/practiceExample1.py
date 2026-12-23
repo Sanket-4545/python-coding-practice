@@ -23,4 +23,4 @@ p3 = product("SmarkWatch" ,3_000)
 
 p1.get_productInfo()
 product.get_count()
-p1.calc_discount(70_000,10)
+p1.calc_discount(p1.price,10)
