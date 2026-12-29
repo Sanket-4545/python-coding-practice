@@ -1,4 +1,5 @@
-f = open("sample.txt" , "w")
-f.write("hey i am write  a file")
+f = open("sample.txt" , "a+")
+f.write(" 12345")
+print(f.read())
 f.close
 
